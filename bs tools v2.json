@@ -1,7 +1,7 @@
 [
   {
   "visibility": "INVISIBLE",
-  "imagefilter": false,
+  "blur": 15,
   "upgrade_skin_enabled": true,
   "upgrade_skin_disabled_versions": ["1.1"],
   "min_version": "1.1",
