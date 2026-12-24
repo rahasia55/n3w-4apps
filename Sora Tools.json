@@ -2,7 +2,7 @@
   {
   "visibility": "INVISIBLE",
   "blur": 20,
-  "upgrade_skin_enabled": true,
+  "upgrade_skin_enabled": false,
   "upgrade_skin_disabled_versions": ["1.1"],
   "min_version": "1.1",
   "app_name": "Sora Tools",
