@@ -1,10 +1,10 @@
 [
   {
   "visibility": "INVISIBLE",
-  "blur": 20,
-  "upgrade_skin_enabled": false,
+  "blur": 0,
+  "upgrade_skin_enabled": true,
   "upgrade_skin_disabled_versions": ["1.1"],
-  "min_version": "1.1",
+  "min_version": "1.3",
   "app_name": "Sora Tools",
   "dialog_title": "New version available. Please update now!",
   "dialog_message": "versi baru tersedia, harap update sekarang!",
