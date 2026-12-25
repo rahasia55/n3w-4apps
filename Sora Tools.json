@@ -1,6 +1,6 @@
 [
   {
-  "visibility": "INVISIBLE",
+  "visibility": "VISIBLE",
   "blur": 0,
   "upgrade_skin_enabled": true,
   "upgrade_skin_disabled_versions": ["1.1"],
