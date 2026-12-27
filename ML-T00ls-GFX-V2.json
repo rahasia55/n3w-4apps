@@ -2,9 +2,9 @@
   {
   "visibility": "INVISIBLE",
  "upgrade_skin_enabled": true,
-    "upgrade_skin_disabled_versions": ["1.1"],
+    "upgrade_skin_disabled_versions": ["1.2"],
   "min_version": "1.1",
-  "app_name": "ML Config",
+  "app_name": "ML Tools GFX",
   "dialog_title": "New version available. Please update now!",
   "dialog_message": "versi baru tersedia, harap update sekarang!",
   "button_update": "Update",
